@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resource Hub | Info Professionals</title>
+    <script src="https://kit.fontawesome.com/64d58efce2.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --accent: #38bdf8;
+            --text-main: #f1f5f9;
+            --text-dim: #94a3b8;
+            --border: #334155;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            margin: 0;
+            padding: 50px 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            letter-spacing: -1px;
+            margin: 0 0 10px 0;
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            color: var(--text-dim);
+            max-width: 650px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+            box-shadow: 0 10px 30px -10px rgba(56, 189, 248, 0.2);
+        }
+
+        .icon-box {
+            font-size: 1.8rem;
+            color: var(--accent);
+            margin-bottom: 16px;
+        }
+
+        .card h3 {
+            margin: 0 0 8px 0;
+            font-size: 1.15rem;
+            font-weight: 600;
+        }
+
+        .card p {
+            color: var(--text-dim);
+            font-size: 0.85rem;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .tag {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--accent);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.65rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-link {
+            display: inline-flex;
+            align-items: center;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--accent);
+            text-transform: uppercase;
+            gap: 8px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border);
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>AI Toolkit for Information Professionals</h1>
+        <p>A comprehensive directory of specialized AI tools for discovery, analysis, accessibility, and machine learning.</p>
+    </header>
+
+    <div class="grid">
+        <a href="https://huggingface.co/spaces/khang119966/DeepSeek-OCR-DEMO" target="_blank" class="card">
+            <div>
+                <div class="icon-box"><i class="fas fa-file-invoice"></i></div>
+                <div class="tag">Vision / Text</div>
+                <h3>Optical Character Recognition</h3>
+                <p>Convert images of printed text into machine-encoded data via DeepSeek.</p>
+            </div>
+            <div class="btn-link">Launch Demo <i class="fas fa-external-link-alt"></i></div>
+        </a>
+
+        <a href="https://ovus00.github.io/handwriting-ai-simple/" target="_blank" class="card">
+            <div>
+                <div class="icon-box"><i class="fas fa-pen-nib"></i></div>
+                <div class="tag">Document Analysis</div>
+                <h3>Handwriting Detection</h3>
+                <p>Interactive demonstration of AI recognizing and digitizing handwritten characters.</p>
+            </div>
+            <div class="btn-link">Launch Demo <i class="fas fa-external-link-alt"></i></div>
+        </a>
+
+        <a href="https://ovus00.github.io/chicken-ai-trainer/" target="_blank" class="card">
+            <div>
+                <div class="icon-box"><i class="fas fa-robot"></i></div>
+                <div class="tag">Machine Learning</div>
+                <h3>Object Detection Trainer</h3>
+                <p>Explore the logic of training AI models to identify specific objects in visual fields.</p>
+            </div>
+            <div class="btn-link">Launch Demo <i class="fas fa-external-link-alt"></i></div>
+        </a>
+
+        <a href="https://lazypy.ro/tts/" target="_blank" class="card">
+            <div>
+                <div class="icon-box"><i class="fas fa-microphone-alt"></i></div>
+                <div class="tag">Audio / Accessibility</div>
+                <h3>Text to Speech</h3>
+                <p>Generate high-quality spoken audio from text inputs using neural voices.</p>
+            </div>
+            <div class="btn-link">Launch Demo <i class="fas fa-external-link-alt"></i></div>
+        </a>
+
+        <a href="https://app.copyleaks.com/text-compare" target="_blank" class="card">
+            <div>
+                <div class="icon-box"><i class="fas fa-clone"></i></div>
+                <div class="tag">Analysis / Integrity</div>
+                <h3>Similarity Checker</h3>
+                <p>Compare documents side-by-side to identify overlapping content.</p>
+            </div>
+            <div class="btn-link">Launch Demo <i class="fas fa-external-link-alt"></i></div>
+        </a>
+
+        <a href="https://portal.vision.cognitive.azure.com/demo/image-captioning" target="_blank" class="card">
+            <div>
+                <div class="icon-box"><i class="fas fa-closed-captioning"></i></div>
+                <div class="tag">Azure Vision</div>
+                <h3>Image Captioning</h3>
+                <p>Generate concise, descriptive captions for visual content using computer vision.</p>
+            </div>
+            <div class="btn-link">Launch Demo <i class="fas fa-external-link-alt"></i></div>
+        </a>
+
+        <a href="https://www.foundmyself.com/tools/image-description-generator" target="_blank" class="card">
+            <div>
+                <div class="icon-box"><i class="fas fa-eye"></i></div>
+                <div class="tag">Accessibility</div>
+                <h3>Image Description</h3>
+                <p>Detailed descriptive text generation specifically designed for Alt-Text.</p>
+            </div>
+            <div class="btn-link">Launch Demo <i class="fas fa-external-link-alt"></i></div>
+        </a>
+
+        <a href="https://web-ai-demo.vercel.app/demos/summarization" target="_blank" class="card">
+            <div>
+                <div class="icon-box"><i class="fas fa-compress-arrows-alt"></i></div>
+                <div class="tag">Natural Language</div>
+                <h3>Text Summarisation</h3>
+                <p>Rapidly condense long-form documents into essential bullet points.</p>
+            </div>
+            <div class="btn-link">Launch Demo <i class="fas fa-external-link-alt"></i></div>
+        </a>
+
+        <a href="https://vlex.com/vincent" target="_blank" class="card">
+            <div>
+                <div class="icon-box"><i class="fas fa-gavel"></i></div>
+                <div class="tag">Legal Discovery</div>
+                <h3>Vincent AI</h3>
+                <p>AI-powered legal research assistant for deep case law analysis.</p>
+            </div>
+            <div class="btn-link">Launch Demo <i class="fas fa-external-link-alt"></i></div>
+        </a>
+
+        <a href="https://scispace.com/" target="_blank" class="card">
+            <div>
+                <div class="icon-box"><i class="fas fa-atom"></i></div>
+                <div class="tag">Academic Research</div>
+                <h3>SciSpace</h3>
+                <p>Platform to find and understand scientific research papers effectively.</p>
+            </div>
+            <div class="btn-link">Launch Demo <i class="fas fa-external-link-alt"></i></div>
+        </a>
+
+        <a href="https://www.bing.com/images/create" target="_blank" class="card">
+            <div>
+                <div class="icon-box"><i class="fas fa-paint-brush"></i></div>
+                <div class="tag">Creative Media</div>
+                <h3>Image Creator</h3>
+                <p>DALL-E powered tool for generating unique illustrations from prompts.</p>
+            </div>
+            <div class="btn-link">Launch Demo <i class="fas fa-external-link-alt"></i></div>
+        </a>
+
+        <a href="https://www.deepl.com/translator" target="_blank" class="card">
+            <div>
+                <div class="icon-box"><i class="fas fa-language"></i></div>
+                <div class="tag">Global Info</div>
+                <h3>DeepL Translator</h3>
+                <p>High-accuracy neural machine translation for multilingual research.</p>
+            </div>
+            <div class="btn-link">Launch Demo <i class="fas fa-external-link-alt"></i></div>
+        </a>
+    </div>
+
+    <footer>
+        <p>Resource hub curated for Information Professionals &copy; 2026</p>
+    </footer>
+</div>
+
+</body>
+</html>
